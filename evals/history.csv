@@ -1,0 +1,24 @@
+﻿시각,label,문항 수,설정,hit,mrr,recall,초
+2026-12-15 10:33,v0.3-vector,32,k=4,0.875,0.802,0.854,0.30
+2026-12-15 11:12,v0.3-vector,27,k=4,0.889,0.821,0.864,0.32
+2026-12-15 11:15,v0.3-k2,27,k=2,0.815,0.796,0.790,0.33
+2026-12-15 11:19,v0.3-vector,27,k=4,0.889,0.821,0.864,0.31
+2026-12-15 11:19,v0.3-vector,27,k=4,0.889,0.821,0.864,0.30
+2026-12-16 11:31,v0.4-keyword,32,k=4 search=keyword,0.938,0.875,0.896,0.08
+2026-12-16 11:31,v0.4-hybrid,32,k=4 search=hybrid,0.969,0.893,0.932,0.42
+2026-12-16 16:09,v0.4-vector-rewrite,32,k=4 search=vector rewrite=rewrite,1.000,0.865,0.943,1.80
+2026-12-16 16:10,v0.4-hybrid-rewrite,32,k=4 search=hybrid rewrite=rewrite,1.000,0.964,0.964,1.74
+2026-12-16 16:12,v0.4-hybrid-multi,32,k=4 search=hybrid rewrite=multi,1.000,0.953,0.964,1.83
+2026-12-17 11:11,v0.4-hybrid-flash,32,k=4 search=hybrid rewrite=none reranker=flashrank,0.250,0.185,0.224,1.28
+2026-12-17 11:13,v0.4-hybrid-ce,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.964,0.964,3.36
+2026-12-17 11:14,v0.4-hybrid-rewrite-flash,32,k=4 search=hybrid rewrite=rewrite reranker=flashrank,0.250,0.154,0.234,2.68
+2026-12-17 11:17,v0.4-hybrid-rewrite-ce,32,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.969,0.964,4.54
+2026-12-17 11:38,v0.4-ce-fetch6,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.984,0.964,1.94
+2026-12-17 11:40,v0.4-ce-fetch12,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.964,0.964,3.39
+2026-12-17 11:43,v0.4-ce-fetch20,32,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.964,0.964,4.10
+2026-12-17 16:33,v0.4-r-vector,35,k=4 search=vector rewrite=none reranker=none,0.886,0.805,0.867,0.29
+2026-12-17 16:34,v0.4-r-header,35,k=4 search=vector rewrite=none reranker=none,0.886,0.805,0.867,0.29
+2026-12-17 16:34,v0.4-r-hybrid,35,k=4 search=hybrid rewrite=none reranker=none,0.971,0.883,0.938,0.30
+2026-12-17 16:35,v0.4-r-hybrid-rewrite,35,k=4 search=hybrid rewrite=rewrite reranker=none,1.000,0.914,0.967,1.66
+2026-12-17 16:38,v0.4-r-hybrid-ce,35,k=4 search=hybrid rewrite=none reranker=cross-encoder,1.000,0.952,0.967,3.43
+2026-12-17 16:41,v0.4-r-hybrid-rewrite-ce,35,k=4 search=hybrid rewrite=rewrite reranker=cross-encoder,1.000,0.957,0.967,4.79
