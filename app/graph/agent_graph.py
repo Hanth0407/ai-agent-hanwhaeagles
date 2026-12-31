@@ -33,7 +33,7 @@ def build_agent_graph(model, tools: list[BaseTool], system_prompt: str, checkpoi
         system = system_prompt
         if state.get("summary"):  # 요약이 있으면 지시문 뒤에 붙인다
             system += f"\n\n# 앞 대화 요약\n{state['summary']}"
-        ai = await llm.ainvoke([SystemMessage(system_prompt), *state["messages"]])
+        ai = await llm.ainvoke([SystemMessage(system), *state["messages"]])
         return {"messages": [ai]}
 
     async def summarize(state: AgentState) -> dict:
